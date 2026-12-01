@@ -83,8 +83,7 @@
             panel1.TabIndex = 1;
             // 
             // pictureBox1
-            // 
-            pictureBox1.Image = Properties.Resources.Captura_de_pantalla_2026_10_26_110704;
+            //
             pictureBox1.Location = new Point(52, 39);
             pictureBox1.Name = "pictureBox1";
             pictureBox1.Size = new Size(174, 230);

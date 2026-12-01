@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("caca")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9e45ce5d5503a0119fc7ed7926183f341a7ec779")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d7ac000708f338f56caeb1c3ef1beedbe3c63a05")]
 [assembly: System.Reflection.AssemblyProductAttribute("caca")]
 [assembly: System.Reflection.AssemblyTitleAttribute("caca")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
