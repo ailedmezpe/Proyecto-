@@ -1,4 +1,4 @@
-﻿namespace caca
+﻿namespace proyecto
 {
     partial class Form1
     {
@@ -29,165 +29,225 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
+            label1 = new Label();
+            panel1 = new Panel();
             pictureBox1 = new PictureBox();
             pictureBox2 = new PictureBox();
-            label1 = new Label();
+            pictureBox3 = new PictureBox();
             label2 = new Label();
             label3 = new Label();
             label4 = new Label();
             label5 = new Label();
-            button1 = new Button();
-            textBox1 = new TextBox();
-            label6 = new Label();
-            textBox2 = new TextBox();
+            label7 = new Label();
+            label8 = new Label();
+            label10 = new Label();
+            label11 = new Label();
+            label12 = new Label();
+            pictureBox4 = new PictureBox();
+            panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox4).BeginInit();
             SuspendLayout();
-            // 
-            // pictureBox1
-            // 
-            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(-1, -1);
-            pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(141, 124);
-            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBox1.TabIndex = 0;
-            pictureBox1.TabStop = false;
-            // 
-            // pictureBox2
-            // 
-            pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
-            pictureBox2.Location = new Point(401, 108);
-            pictureBox2.Name = "pictureBox2";
-            pictureBox2.Size = new Size(185, 126);
-            pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBox2.TabIndex = 1;
-            pictureBox2.TabStop = false;
             // 
             // label1
             // 
             label1.AutoSize = true;
-            label1.Font = new Font("Stencil", 16F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.ForeColor = SystemColors.ButtonHighlight;
-            label1.Location = new Point(354, 9);
+            label1.Font = new Font("Segoe UI", 35F);
+            label1.ForeColor = Color.White;
+            label1.Location = new Point(293, 9);
             label1.Name = "label1";
-            label1.Size = new Size(280, 38);
-            label1.TabIndex = 2;
-            label1.Text = "GOL COLLECTION";
+            label1.Size = new Size(196, 62);
+            label1.TabIndex = 0;
+            label1.Text = "JERSEYS";
+            // 
+            // panel1
+            // 
+            panel1.BackColor = Color.Silver;
+            panel1.Controls.Add(label12);
+            panel1.Controls.Add(label11);
+            panel1.Controls.Add(label10);
+            panel1.Controls.Add(label8);
+            panel1.Controls.Add(label7);
+            panel1.Controls.Add(label5);
+            panel1.Controls.Add(label4);
+            panel1.Controls.Add(label3);
+            panel1.Controls.Add(label2);
+            panel1.Controls.Add(pictureBox3);
+            panel1.Controls.Add(pictureBox2);
+            panel1.Controls.Add(pictureBox1);
+            panel1.Location = new Point(-9, 74);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(811, 348);
+            panel1.TabIndex = 1;
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.Image = Properties.Resources.Captura_de_pantalla_2026_10_26_110704;
+            pictureBox1.Location = new Point(52, 39);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(174, 230);
+            pictureBox1.SizeMode = PictureBoxSizeMode.CenterImage;
+            pictureBox1.TabIndex = 0;
+            pictureBox1.TabStop = false;
+            pictureBox1.Click += pictureBox1_Click;
+            // 
+            // pictureBox2
+            // 
+            pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
+            pictureBox2.Location = new Point(324, 39);
+            pictureBox2.Name = "pictureBox2";
+            pictureBox2.Size = new Size(174, 230);
+            pictureBox2.SizeMode = PictureBoxSizeMode.StretchImage;
+            pictureBox2.TabIndex = 1;
+            pictureBox2.TabStop = false;
+            // 
+            // pictureBox3
+            // 
+            pictureBox3.Image = (Image)resources.GetObject("pictureBox3.Image");
+            pictureBox3.Location = new Point(600, 39);
+            pictureBox3.Name = "pictureBox3";
+            pictureBox3.Size = new Size(174, 230);
+            pictureBox3.SizeMode = PictureBoxSizeMode.StretchImage;
+            pictureBox3.TabIndex = 2;
+            pictureBox3.TabStop = false;
             // 
             // label2
             // 
             label2.AutoSize = true;
-            label2.ForeColor = SystemColors.ButtonHighlight;
-            label2.Location = new Point(292, 267);
+            label2.Location = new Point(52, 272);
             label2.Name = "label2";
-            label2.Size = new Size(76, 25);
+            label2.Size = new Size(172, 15);
             label2.TabIndex = 3;
-            label2.Text = "Usuario:";
+            label2.Text = "   Jersey Juarez Local 2026-2027 ";
             // 
             // label3
             // 
             label3.AutoSize = true;
-            label3.ForeColor = SystemColors.ButtonHighlight;
-            label3.Location = new Point(292, 332);
+            label3.Location = new Point(324, 272);
             label3.Name = "label3";
-            label3.Size = new Size(105, 25);
+            label3.Size = new Size(169, 15);
             label3.TabIndex = 4;
-            label3.Text = "Contraseña:";
+            label3.Text = "  Jersey Tigres Local 2026-2027 ";
             // 
             // label4
             // 
             label4.AutoSize = true;
-            label4.ForeColor = SystemColors.ButtonHighlight;
-            label4.Location = new Point(354, 486);
+            label4.Location = new Point(600, 272);
             label4.Name = "label4";
-            label4.Size = new Size(160, 25);
+            label4.Size = new Size(167, 15);
             label4.TabIndex = 5;
-            label4.Text = "¿No tienes cuenta?";
+            label4.Text = "  Jerser Chivas Local 2026-2027";
             // 
             // label5
             // 
             label5.AutoSize = true;
-            label5.ForeColor = SystemColors.HotTrack;
-            label5.Location = new Point(509, 486);
+            label5.Location = new Point(113, 287);
             label5.Name = "label5";
-            label5.Size = new Size(90, 25);
+            label5.Size = new Size(43, 15);
             label5.TabIndex = 6;
-            label5.Text = "Registrate";
+            label5.Text = "$ 1,699";
             // 
-            // button1
+            // label7
             // 
-            button1.BackColor = Color.MediumBlue;
-            button1.ForeColor = SystemColors.ButtonHighlight;
-            button1.Location = new Point(414, 399);
-            button1.Name = "button1";
-            button1.Size = new Size(185, 65);
-            button1.TabIndex = 7;
-            button1.Text = "INICIAR SESION";
-            button1.UseVisualStyleBackColor = false;
+            label7.AutoSize = true;
+            label7.Location = new Point(382, 287);
+            label7.Name = "label7";
+            label7.Size = new Size(43, 15);
+            label7.TabIndex = 7;
+            label7.Text = "$ 1,999";
             // 
-            // textBox1
+            // label8
             // 
-            textBox1.Location = new Point(398, 267);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(225, 31);
-            textBox1.TabIndex = 8;
+            label8.AutoSize = true;
+            label8.Location = new Point(664, 287);
+            label8.Name = "label8";
+            label8.Size = new Size(43, 15);
+            label8.TabIndex = 8;
+            label8.Text = "$ 1,999";
             // 
-            // label6
+            // label10
             // 
-            label6.AutoSize = true;
-            label6.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label6.ForeColor = SystemColors.ButtonHighlight;
-            label6.Location = new Point(393, 59);
-            label6.Name = "label6";
-            label6.Size = new Size(206, 32);
-            label6.TabIndex = 9;
-            label6.Text = "INICIO DE SESION";
+            label10.AutoSize = true;
+            label10.BackColor = Color.MidnightBlue;
+            label10.ForeColor = Color.White;
+            label10.Location = new Point(372, 302);
+            label10.Name = "label10";
+            label10.Size = new Size(64, 15);
+            label10.TabIndex = 10;
+            label10.Text = "COMPRAR";
             // 
-            // textBox2
+            // label11
             // 
-            textBox2.Location = new Point(398, 329);
-            textBox2.Name = "textBox2";
-            textBox2.Size = new Size(225, 31);
-            textBox2.TabIndex = 10;
+            label11.AutoSize = true;
+            label11.BackColor = Color.MidnightBlue;
+            label11.ForeColor = Color.White;
+            label11.Location = new Point(655, 302);
+            label11.Name = "label11";
+            label11.Size = new Size(64, 15);
+            label11.TabIndex = 11;
+            label11.Text = "COMPRAR";
+            label11.Click += label11_Click;
+            // 
+            // label12
+            // 
+            label12.AutoSize = true;
+            label12.BackColor = Color.MidnightBlue;
+            label12.ForeColor = Color.White;
+            label12.Location = new Point(104, 302);
+            label12.Name = "label12";
+            label12.Size = new Size(64, 15);
+            label12.TabIndex = 12;
+            label12.Text = "COMPRAR";
+            // 
+            // pictureBox4
+            // 
+            pictureBox4.Image = (Image)resources.GetObject("pictureBox4.Image");
+            pictureBox4.Location = new Point(113, 2);
+            pictureBox4.Name = "pictureBox4";
+            pictureBox4.Size = new Size(66, 69);
+            pictureBox4.SizeMode = PictureBoxSizeMode.StretchImage;
+            pictureBox4.TabIndex = 13;
+            pictureBox4.TabStop = false;
             // 
             // Form1
             // 
-            AutoScaleDimensions = new SizeF(10F, 25F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.MidnightBlue;
-            ClientSize = new Size(800, 551);
-            Controls.Add(textBox2);
-            Controls.Add(label6);
-            Controls.Add(textBox1);
-            Controls.Add(button1);
-            Controls.Add(label5);
-            Controls.Add(label4);
-            Controls.Add(label3);
-            Controls.Add(label2);
+            ClientSize = new Size(800, 450);
+            Controls.Add(pictureBox4);
+            Controls.Add(panel1);
             Controls.Add(label1);
-            Controls.Add(pictureBox2);
-            Controls.Add(pictureBox1);
             Name = "Form1";
             Text = "Form1";
+            panel1.ResumeLayout(false);
+            panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox3).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox4).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
 
         #endregion
 
-        private PictureBox pictureBox1;
-        private PictureBox pictureBox2;
         private Label label1;
-        private Label label2;
-        private Label label3;
-        private Label label4;
+        private Panel panel1;
+        private PictureBox pictureBox1;
+        private PictureBox pictureBox3;
+        private PictureBox pictureBox2;
         private Label label5;
-        private Button button1;
-        private TextBox textBox1;
-        private Label label6;
-        private TextBox textBox2;
+        private Label label4;
+        private Label label3;
+        private Label label2;
+        private Label label10;
+        private Label label8;
+        private Label label7;
+        private Label label12;
+        private Label label11;
+        private PictureBox pictureBox4;
     }
 }

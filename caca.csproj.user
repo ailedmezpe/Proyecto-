@@ -4,7 +4,16 @@
     <Compile Update="C:\Users\any_7\Documents\proyecto parte ailed.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="elprofemedijo.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form3.cs">
       <SubType>Form</SubType>
     </Compile>
   </ItemGroup>

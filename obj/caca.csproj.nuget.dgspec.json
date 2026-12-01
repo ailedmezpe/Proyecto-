@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\any_7\\Documents\\ailed poo\\caca\\caca\\caca.csproj": {}
+    "C:\\Users\\any_7\\Documents\\proyectos\\proyecto\\caca.csproj": {}
   },
   "projects": {
-    "C:\\Users\\any_7\\Documents\\ailed poo\\caca\\caca\\caca.csproj": {
+    "C:\\Users\\any_7\\Documents\\proyectos\\proyecto\\caca.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\any_7\\Documents\\ailed poo\\caca\\caca\\caca.csproj",
+        "projectUniqueName": "C:\\Users\\any_7\\Documents\\proyectos\\proyecto\\caca.csproj",
         "projectName": "caca",
-        "projectPath": "C:\\Users\\any_7\\Documents\\ailed poo\\caca\\caca\\caca.csproj",
+        "projectPath": "C:\\Users\\any_7\\Documents\\proyectos\\proyecto\\caca.csproj",
         "packagesPath": "C:\\Users\\any_7\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\any_7\\Documents\\ailed poo\\caca\\caca\\obj\\",
+        "outputPath": "C:\\Users\\any_7\\Documents\\proyectos\\proyecto\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\any_7\\AppData\\Roaming\\NuGet\\NuGet.Config",
