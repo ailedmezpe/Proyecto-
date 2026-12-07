@@ -59,5 +59,15 @@ namespace caca.Properties {
                 resourceCulture = value;
             }
         }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap fc_juarez_presenta_franjas_rojas {
+            get {
+                object obj = ResourceManager.GetObject("fc-juarez-presenta-franjas-rojas", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
     }
 }
